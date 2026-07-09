@@ -96,7 +96,7 @@ Follow these steps to set up and run the application locally.
 
 ## 🔑 Demo Access
 
-When launching the frontend, you will be greeted by the enterprise login page. Use either of these credentials:
+When launching the frontend, you will be greeted by the dummy login page. Use either of these credentials:
 
 | Username | Password | Role |
 | :--- | :--- | :--- |
